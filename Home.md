@@ -6,7 +6,7 @@ Brain structure and functions dynamically changes during the adolescent, however
 ## Run the codes according to the order:
 
 ### Step_1st_PrepareData:
-#### Step_1st_SubjectFilter.R 
+##### Step_1st_SubjectFilter.R 
 Selecting our sample (i.e., 713 subjects). 
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0; restExclude = 0; restExcludeVoxelwise = 0; nbackExclude = 0; nbackExcludeVoxelwise = 0; idemoFcExclude = 0; idemoFcExcludeVoxelwise = 0. Finally, a sample of 713 subjects was created.```
 #### Step_2nd_ExtractBehavior.R
