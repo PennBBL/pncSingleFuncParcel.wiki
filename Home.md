@@ -3,19 +3,19 @@ Welcome to the pncSingleFuncParcel wiki!
 ## Abstract: 
 Brain structure and functions dynamically changes during the adolescent, however, the comparison of parcellation across this stage is still absent.  
 
-# Run the codes according to the order:
+## Run the codes according to the order:
 
-## Step_1st_PrepareData:
-### Step_1st_SubjectFilter.R 
+### Step_1st_PrepareData:
+#### Step_1st_SubjectFilter.R 
 Selecting our sample (i.e., 713 subjects). 
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0; restExclude = 0; restExcludeVoxelwise = 0; nbackExclude = 0; nbackExcludeVoxelwise = 0; idemoFcExclude = 0; idemoFcExcludeVoxelwise = 0. Finally, a sample of 713 subjects was created.```
-### Step_2nd_ExtractBehavior.R
+#### Step_2nd_ExtractBehavior.R
 <br>&emsp; ```We extracted the demographics, head motion during diffusion scanning and executive function performance.``` 
-### Step_3rd_CopyStructFSFiles.m
+#### Step_3rd_CopyStructFSFiles.m
 <br>&emsp; ```Copying FreeSurfer processing results of structural MRI data, will be used for projecting functional data to surface space.```
-### Step_4th_DataFSProcessing.m
+#### Step_4th_DataFSProcessing.m
 <br>&emsp; ```Projecting functional time series to surface space, and smoothing with 6mm kernel size in the fsaverage5 surface space. Particularly, resting-state data has 120 time points, Nback fMRI data has 231 time points, and emotion identification fMRI data has 204 time points.```
-### Step_5th_MergeModalities.m
+#### Step_5th_MergeModalities.m
 <br>&emsp; ```Merging the three functional MRI modality across time points. So we have one functional imaging data with 555 time points for each subject.```
 
 ### 2nd_Matrix_Extraction_Remove_BrainStem.m 
