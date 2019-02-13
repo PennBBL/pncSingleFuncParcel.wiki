@@ -63,7 +63,7 @@ As we have three modalities (resting-state, nback and emotion identification fMR
 <br>```Step_9th_Correspondence_YeoSystems.m
 <br>&emsp; Calculating the overlap between group atlas from Kong et al., method and Yeo 17 atlas (Yeo et al., 2011, J Neurophysiol) in order to name each network. 
 
-### Note: in all the following analysis, we will mainly focus on loading atlas (or probabilistic atlas) and use hard label atlas as validation. That because we support the idea that each brain area may could involve in multiple brain functions. 
+#### Note: in all the following analysis, we will mainly focus on loading atlas (or probabilistic atlas) and use hard label atlas as validation. That because we support the idea that each brain area may could involve in multiple brain functions. 
 ### Step_4th_ARI:
 
 ### Step_5th_NetworkSizeEffects:
