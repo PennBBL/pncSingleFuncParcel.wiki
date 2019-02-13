@@ -4,7 +4,6 @@ Welcome to the pncSingleFuncParcel wiki!
 Brain structure and functions dynamically changes during the adolescent, however, the comparison of parcellation across this stage is still absent.  
 
 ## Run the codes according to the order:
-
 ### Step_1st_PrepareData:
 ```Step_1st_SubjectFilter.R```
 <br>&emsp; Selecting our sample (i.e., 713 subjects). 
@@ -14,16 +13,36 @@ Brain structure and functions dynamically changes during the adolescent, however
 <br>```Step_3rd_CopyStructFSFiles.R```
 <br>&emsp; Copying FreeSurfer processing results of structural MRI data, will be used for projecting functional data to surface space.
 <br>```Step_4th_DataFSProcessing.m```  
-&emsp; Projecting functional time series to surface space, and smoothing with 6mm kernel size in the fsaverage5 surface space. Particularly, resting-state data has 120 time points, Nback fMRI data has 231 time points, and emotion identification fMRI data has 204 time points.
+&emsp; Projecting functional time series to surface space, and smoothing with 6mm kernel size in the fsaverage5 surface space. Particularly, resting-state data has 120 time points, Nback fMRI data has 231 time points, and emotion identification fMRI data has 204 time points. For task fMRI data, we have regressed the task information.
 <br>```Step_5th_MergeModalities.m``` 
 <br>&emsp; Merging the three functional MRI modality across time points. So we have one functional imaging data with 555 time points for each subject.
 
 ### Step_2nd_SingleParcellation:
-Here, step1 to step4 are codes for single brain functional parcellation (Li et al., 2017, NeuroImage). See https://github.com/hmlicas/Collaborative_Brain_Decomposition for the codes of single parcellation.
+Here, step1 to step4 are codes for single brain functional parcellation (Li et al., 2017, NeuroImage). See https://github.com/hmlicas/Collaborative_Brain_Decomposition for the codes of single parcellation. According to Yeo atlas (Yeo et al., 2011, J Neurophysiol), we parcellated the brain into 17 networks. 
 ```Step_1st_CreatePrepData.m```
-<br>&emsp; Create the spatial neighborhood for fsaverage5 surface space.
+<br>&emsp; Creating the spatial neighborhood for fsaverage5 surface space. After removing medial wall, we have 18715 vertices.
 ```Step_2nd_ParcellationInitialize.m```
- 
+<br>&emsp; Calculating the group parcellation, which will be the initialization of single subject parcellation. We randomly chose 100 subjects and combined these subjects' data along time points and run non-negative matrix factorization (NMF) to decompose the whole brain into 17 networks. We repeated this procedure 50 times, finally 50 group atlas was acquired.
+```Step_3rd_SelRobustInit.m```
+<br>&emsp; Using normalized cuts based spectrum clustering method to cluster the acquired 50 group atlases. Finally, one group atlas was acquired. 
+```Step_4th_IndividualParcel.m```
+<br>&emsp; Based on the acquired group atlas and the subject's specific fMRI data, we calculated the atlas for this specific subject. Finally, each subject had a loading matrix (size: 18715*17), in which the loading value quantifies the probability each vertex belonging to each network. 
+```Step_5th_AtlasInformation_Extract.m```
+<br>&emsp; Extracting all subjects' loading matrix information into the same folder.
+<br>&emsp; Also, calculating the hard label for each subject by categorizing each vertex to the network with the highest loading, and extracting all subjects' hard label information into the same folder.
+```Step_6th_GroupAtlas_Extract.m```
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
