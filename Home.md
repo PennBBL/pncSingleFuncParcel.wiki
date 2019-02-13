@@ -57,14 +57,19 @@ As we have three modalities (resting-state, nback and emotion identification fMR
 <br>```Step_6th_Homogeneity.m```
 <br>&emsp; Calculating the within-network time series homogeneity of the atlas for each subject. 
 <br>```Step_7th_Visualize_Workbench.m```
-<br>&emsp; Creating the files for visualization in workbench, mainly one group atlas and two single subjects' atlases.
+<br>&emsp; Creating the files for visualization in workbench, including one group atlas and two single subjects' atlases.
 <br>```Step_8th_LabelVariability_Map.m```
+<br>&emsp; Calculating the inter-subjects variability and creating files for visualization in workbench.
+<br>```Step_9th_Correspondence_YeoSystems.m
+<br>&emsp; Calculating the overlap between group atlas from Kong et al., method and Yeo 17 atlas (Yeo et al., 2011, J Neurophysiol) in order to name each network. 
 
+### Step_4th_ARI:
 
+### Step_5th_NetworkSizeEffects:
 
+### Step_6th_PredictionEffects:
 
-
-
+### Step_7th_Corr_EvoGradientMyelinScalingCBF
 
 
 
