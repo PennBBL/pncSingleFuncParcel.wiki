@@ -66,8 +66,12 @@ As we have three modalities (resting-state, nback and emotion identification fMR
 ### Step_4th_ARI:
 
 ### Step_5th_NetworkSizeEffects:
+<br>```Step1_NetworkSize_AtlasLoading_AgeCognitionEffects.R```
+<br>&emsp; Calculating the within-network time series homogeneity of the atlas for each subject. 
+<br>```Step2_NetworkSize_AtlasLabel_AgeCognitionEffects.R```
+<br>&emsp; Creating the files for visualization in workbench, including one group atlas and two single subjects' atlases.
 
-### Step_6th_PredictionEffects:
+### Step_6th_PredictionAnalysis:
 
 ### Step_7th_Corr_EvoGradientMyelinScalingCBF
 
