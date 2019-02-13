@@ -63,15 +63,18 @@ As we have three modalities (resting-state, nback and emotion identification fMR
 <br>```Step_9th_Correspondence_YeoSystems.m
 <br>&emsp; Calculating the overlap between group atlas from Kong et al., method and Yeo 17 atlas (Yeo et al., 2011, J Neurophysiol) in order to name each network. 
 
+### Note: in all the following analysis, we will mainly focus on loading atlas (or probabilistic atlas) and use hard label atlas as validation. That because we support the idea that each brain area may could involve in multiple brain functions. 
 ### Step_4th_ARI:
 
 ### Step_5th_NetworkSizeEffects:
+We tested if network size change with age or cognition. Network size was quantified by the sum of loadings of the network. 
 <br>```Step1_NetworkSize_AtlasLoading_AgeCognitionEffects.R```
 <br>&emsp; Calculating the within-network time series homogeneity of the atlas for each subject. 
 <br>```Step2_NetworkSize_AtlasLabel_AgeCognitionEffects.R```
 <br>&emsp; Creating the files for visualization in workbench, including one group atlas and two single subjects' atlases.
 
 ### Step_6th_PredictionAnalysis:
+### Step_1st_AgeCognitionPsycho_SaveMat.R
 
 ### Step_7th_Corr_EvoGradientMyelinScalingCBF
 
