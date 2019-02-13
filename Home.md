@@ -10,7 +10,7 @@ Step_1st_SubjectFilter.R <br>&emsp;
 Selecting our sample (i.e., 713 subjects). 
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0; restExclude = 0; restExcludeVoxelwise = 0; nbackExclude = 0; nbackExcludeVoxelwise = 0; idemoFcExclude = 0; idemoFcExcludeVoxelwise = 0. Finally, a sample of 713 subjects was created.```
 Step_2nd_ExtractBehavior.R <br>&emsp;
-<br>&emsp; ```We extracted the demographics, head motion during diffusion scanning and executive function performance.``` 
+```We extracted the demographics, head motion during diffusion scanning and executive function performance.``` 
 Step_3rd_CopyStructFSFiles.m
 <br>&emsp; ```Copying FreeSurfer processing results of structural MRI data, will be used for projecting functional data to surface space.```
 Step_4th_DataFSProcessing.m
