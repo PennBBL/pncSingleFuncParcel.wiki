@@ -44,6 +44,17 @@ Here, step1 to step4 are codes for single brain functional parcellation (Li et a
 <br>&emsp; Calculating the overlap between our group atlas and Yeo 17 atlas (Yeo et al., 2011, J Neurophysiol) in order to name each network in our atlas. 
 
 ### Step_3rd_SingleParcellation_Kong:
+Using Kong et al's single brain parcellation method (Kong et al., 2018, Cerebral Cortex; https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Kong2019_MSHBM) on our dataset. Then we will test the consistence between our results and Kong et al's method. 
+<br>```Step_1st_ConvertFileFormat.m```
+<br>&emsp; Converting .mgh file into .nii.gz file. Kong et al's method need this kind input.
+<br>```Step_2nd_PrepareInput_ForGenerateProfile.m```
+As we have three modalities (resting-state, nback and emotion identification fMRI) and Kong et al's method needs multiple sessions data, so we just used each modality as a separate session. So, we have three sessions here. 
+<br>```Step_3rd_GenerateProfile.m```
+<br>&emsp; Generate the functional connectivity profiles and estimate initialization parameters
+<br>```Step_4th_PrepareInput_ForParcellation.m```
+<br>&emsp; ```Step_5th_IndividualizedParcellation.m```
+
+
 
 
 
