@@ -5,9 +5,17 @@ Brain structure and functions dynamically changes during the adolescent, however
 
 Executive function develops rapidly during adolescence, and failures of executive function are associated with both risk-taking behaviors and psychopathology. However, it remains relatively unknown how structural brain networks mature during this critical period to facilitate energetically demanding transitions to activate the frontoparietal system, which is critical for executive function. In a sample of 946 human youths (ages 8-23 yr) who completed diffusion imaging as part of the Philadelphia Neurodevelopment Cohort, we capitalized upon recent advances in network control theory in order to calculate the control energy necessary to activate the frontoparietal system given the existing structural network topology. We found that the control energy required to activate the frontoparietal system declined with development. Moreover, we found that this control energy pattern contains sufficient information to make accurate predictions about individuals' brain maturity. Finally, the control energy costs of the cingulate cortex were negatively correlated with executive performance, and partially mediated the development of executive performance with age. These results could not be explained by changes in general network control properties or in network modularity. Taken together, our results reveal a mechanism by which structural networks develop during adolescence to facilitate the instantiation of activation states necessary for executive function. 
 
-## Run the codes according to the order:
+# Run the codes according to the order:
 
-### 1st_SubjectFilter.R: 
+## Step_1st_PrepareData:
+### Step_1st_SubjectFilter.R 
+Selecting our sample (i.e., 713 subjects). 
+<br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0; restExclude = 0; restExcludeVoxelwise = 0; nbackExclude = 0; nbackExcludeVoxelwise = 0; idemoFcExclude = 0; idemoFcExcludeVoxelwise = 0. Finally, a sample of 946 subjects was created.```
+### Step_2nd_ExtractBehavior.R
+### Step_3rd_CopyStructFSFiles.m
+### Step_4th_DataFSProcessing.m
+### Step_5th_MergeModalities.m
+
 Selecting our sample (i.e., 946 subjects). 
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0. Or the remaining 949 subjects, 3 subjects were excluded because one brain region was missing during the brain parcellation. Finally, a sample of 946 subjects was created.```
 
