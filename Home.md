@@ -11,7 +11,7 @@ Selecting our sample (i.e., 713 subjects).
 <br>&emsp; Inclusion criteria: fsFinalExclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0; restExclude = 0; restExcludeVoxelwise = 0; nbackExclude = 0; nbackExcludeVoxelwise = 0; idemoFcExclude = 0; idemoFcExcludeVoxelwise = 0. Finally, a sample of 713 subjects was created.
 &emsp;```Step_2nd_ExtractBehavior.R```
 <br>&emsp; We extracted the demographics, head motion during diffusion scanning and executive function performance.
-&emsp;```Step_3rd_CopyStructFSFiles.m```
+&emsp;```Step_2nd_ExtractBehavior.R```
 <br>&emsp; Copying FreeSurfer processing results of structural MRI data, will be used for projecting functional data to surface space.
 &emsp;```Step_4th_DataFSProcessing.m```  
 <br>&emsp; Projecting functional time series to surface space, and smoothing with 6mm kernel size in the fsaverage5 surface space. Particularly, resting-state data has 120 time points, Nback fMRI data has 231 time points, and emotion identification fMRI data has 204 time points.
