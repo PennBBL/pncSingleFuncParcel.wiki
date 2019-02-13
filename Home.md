@@ -13,10 +13,10 @@ Selecting our sample (i.e., 713 subjects).
 <br>&emsp; We extracted the demographics, head motion during diffusion scanning and executive function performance.
 <br>&emsp;```Step_3rd_CopyStructFSFiles.m```<br>&emsp;
 <br>&emsp; Copying FreeSurfer processing results of structural MRI data, will be used for projecting functional data to surface space.;
-Step_4th_DataFSProcessing.m  <br>&emsp;
-```Projecting functional time series to surface space, and smoothing with 6mm kernel size in the fsaverage5 surface space. Particularly, resting-state data has 120 time points, Nback fMRI data has 231 time points, and emotion identification fMRI data has 204 time points.```<br>&emsp;
-Step_5th_MergeModalities.m <br>&emsp;
-```Merging the three functional MRI modality across time points. So we have one functional imaging data with 555 time points for each subject.```
+<br>&emsp;```Step_4th_DataFSProcessing.m```  
+```Projecting functional time series to surface space, and smoothing with 6mm kernel size in the fsaverage5 surface space. Particularly, resting-state data has 120 time points, Nback fMRI data has 231 time points, and emotion identification fMRI data has 204 time points.```
+<br>&emsp;```Step_5th_MergeModalities.m``` 
+Merging the three functional MRI modality across time points. So we have one functional imaging data with 555 time points for each subject.
 
 ### 2nd_Matrix_Extraction_Remove_BrainStem.m 
 Copying probabilistic matrices and removing the 192th region (i.e., lateraloccipital_2_L) from the matrix for all 946 subjects, resulting in a 232*232 matrix for each subject. We removed this region because it was missing in 18 subjects' brain parcellation map. 
