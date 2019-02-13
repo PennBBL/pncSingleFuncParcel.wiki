@@ -37,8 +37,13 @@ Here, step1 to step4 are codes for single brain functional parcellation (Li et a
 <br>```Step_8th_Visualize_Workbench_Atlas.m```
 <br>&emsp; Creating files for workbench visualization, including group loading map of 17 network, group hard label atlas and two specific subjects' hard label atlases.
 <br>```Step_9th_Visualize_Workbench_AtlasVariability.m```
-<br>&emsp; 
+<br>&emsp; Calculating inter-subjects variability of loadings according to the formula: MADM=median(|x(i) - median(x)|).
+<br>&emsp; Calculating the average of 17 variability brain map.
+<br>&emsp; Calculating inter-subjects variability of all subjects hard label atlases according to the formula: H(x)=-sum(p(label(i))*log2(p(label(i))), i is from 1 to 17, p(label(i)) is the probability label(i) appears. 
+<br>```Step_10th_Correspondence_YeoSystems.m```
+<br>&emsp; Calculating the overlap between our group atlas and Yeo 17 atlas (Yeo et al., 2011, J Neurophysiol) in order to name each network in our atlas. 
 
+### Step_3rd_SingleParcellation:
 
 
 
