@@ -43,7 +43,7 @@ Here, step1 to step4 are codes for single brain functional parcellation (Li et a
 <br>```Step_10th_Correspondence_YeoSystems.m```
 <br>&emsp; Calculating the overlap between our group atlas and Yeo 17 atlas (Yeo et al., 2011, J Neurophysiol) in order to name each network in our atlas. 
 
-### Step_3rd_SingleParcellation:
+### Step_3rd_SingleParcellation_Kong:
 
 
 
