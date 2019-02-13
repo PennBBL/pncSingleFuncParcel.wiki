@@ -31,7 +31,13 @@ Here, step1 to step4 are codes for single brain functional parcellation (Li et a
 <br>&emsp; Extracting all subjects' loading matrix information into the same folder.
 <br>&emsp; Also, calculating the hard label for each subject by categorizing each vertex to the network with the highest loading, and extracting all subjects' hard label information into the same folder.
 <br>```Step_6th_GroupAtlas_Extract.m```
-
+<br>&emsp; Extract loading matrix group atlas (the output of the script 'Step_3rd_SelRobustInit.m') and create the group hard label atlas by categorizing each vertex to the network with the highest loading.
+<br>```Step_7th_Homogeneity.m```
+<br>&emsp; Calculating the time series homogeneity for each subject based on their hard label atlas. The homogeneity was computed by averaging Pearson's correlations between the time series of all pairs of vertices within each network. The average correlations were then averaged across all networks while accounting for network size (Kong et al., 2018, Cerebral Cortex).
+<br>```Step_8th_Visualize_Workbench_Atlas.m```
+<br>&emsp; Creating files for workbench visualization, including group loading map of 17 network, group hard label atlas and two specific subjects' hard label atlases.
+<br>```Step_9th_Visualize_Workbench_AtlasVariability.m```
+<br>&emsp; 
 
 
 
