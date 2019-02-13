@@ -67,7 +67,7 @@ As we have three modalities (resting-state, nback and emotion identification fMR
 ### Step_4th_ARI:
 
 ### Step_5th_NetworkSizeEffects:
-We tested if network size change with age or cognition. Network size was quantified by the sum of loadings of the network. 
+We tested if network size change with age or cognition. For loading atlas, network size was quantified by the sum of loadings of the network. For hard label atlas, network size was quantified by the number of vertices. 
 <br>```Step1_NetworkSize_AtlasLoading_AgeCognitionEffects.R```
 <br>&emsp; Calculating the within-network time series homogeneity of the atlas for each subject. 
 <br>```Step2_NetworkSize_AtlasLabel_AgeCognitionEffects.R```
