@@ -19,7 +19,11 @@ Brain structure and functions dynamically changes during the adolescent, however
 <br>&emsp; Merging the three functional MRI modality across time points. So we have one functional imaging data with 555 time points for each subject.
 
 ### Step_2nd_SingleParcellation:
-
+Here, step1 to step4 are codes for single brain functional parcellation (Li et al., 2017, NeuroImage). See https://github.com/hmlicas/Collaborative_Brain_Decomposition for the codes of single parcellation.
+```Step_1st_CreatePrepData.m```
+<br>&emsp; Create the spatial neighborhood for fsaverage5 surface space.
+```Step_2nd_ParcellationInitialize.m```
+ 
 
 
 
