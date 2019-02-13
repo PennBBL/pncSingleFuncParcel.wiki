@@ -18,6 +18,14 @@ Brain structure and functions dynamically changes during the adolescent, however
 <br>```Step_5th_MergeModalities.m``` 
 <br>&emsp; Merging the three functional MRI modality across time points. So we have one functional imaging data with 555 time points for each subject.
 
+### Step_2nd_SingleParcellation:
+
+
+
+
+
+
+
 ### 2nd_Matrix_Extraction_Remove_BrainStem.m 
 Copying probabilistic matrices and removing the 192th region (i.e., lateraloccipital_2_L) from the matrix for all 946 subjects, resulting in a 232*232 matrix for each subject. We removed this region because it was missing in 18 subjects' brain parcellation map. 
 
