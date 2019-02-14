@@ -19,29 +19,29 @@ Brain structure and functions dynamically changes during the adolescent, however
 
 ### Step_2nd_SingleParcellation:
 Here, step1 to step4 are codes for single brain functional parcellation (Li et al., 2017, NeuroImage). See https://github.com/hmlicas/Collaborative_Brain_Decomposition for the codes of single parcellation. According to Yeo atlas (Yeo et al., 2011, J Neurophysiol), we parcellated the brain into 17 networks. 
-<br>```Step_1st_CreatePrepData.m```
-<br>&emsp; Creating the spatial neighborhood for fsaverage5 surface space. After removing medial wall, we have 18715 vertices.
-<br>```Step_2nd_ParcellationInitialize.m```
-<br>&emsp; Calculating the group parcellation, which will be the initialization of single subject parcellation. We randomly chose 100 subjects and combined these subjects' data along time points and run non-negative matrix factorization (NMF) to decompose the whole brain into 17 networks. We repeated this procedure 50 times, finally 50 group atlas was acquired.
-<br>```Step_3rd_SelRobustInit.m```
-<br>&emsp; Using normalized cuts based spectrum clustering method to cluster the acquired 50 group atlases. Finally, one group atlas was acquired. 
-<br>```Step_4th_IndividualParcel.m```
-<br>&emsp; Based on the acquired group atlas and the subject's specific fMRI data, we calculated the atlas for this specific subject. Finally, each subject had a loading matrix (size: 18715*17), in which the loading value quantifies the probability each vertex belonging to each network. 
-<br>```Step_5th_AtlasInformation_Extract.m```
-<br>&emsp; Extracting all subjects' loading matrix information into the same folder.
-<br>&emsp; Also, calculating the hard label for each subject by categorizing each vertex to the network with the highest loading, and extracting all subjects' hard label information into the same folder.
-<br>```Step_6th_GroupAtlas_Extract.m```
-<br>&emsp; Extract loading matrix group atlas (the output of the script 'Step_3rd_SelRobustInit.m') and create the group hard label atlas by categorizing each vertex to the network with the highest loading.
-<br>```Step_7th_Homogeneity.m```
-<br>&emsp; Calculating the time series homogeneity for each subject based on their hard label atlas. The homogeneity was computed by averaging Pearson's correlations between the time series of all pairs of vertices within each network. The average correlations were then averaged across all networks while accounting for network size (Kong et al., 2018, Cerebral Cortex).
-<br>```Step_8th_Visualize_Workbench_Atlas.m```
-<br>&emsp; Creating files for workbench visualization, including group loading map of 17 network, group hard label atlas and two specific subjects' hard label atlases.
-<br>```Step_9th_Visualize_Workbench_AtlasVariability.m```
-<br>&emsp; Calculating inter-subjects variability of loadings according to the formula: MADM=median(|x(i) - median(x)|).
-<br>&emsp; Calculating the average of 17 variability brain map.
-<br>&emsp; Calculating inter-subjects variability of all subjects hard label atlases according to the formula: H(x)=-sum(p(label(i))*log2(p(label(i))), i is from 1 to 17, p(label(i)) is the probability label(i) appears. 
-<br>```Step_10th_Correspondence_YeoSystems.m```
-<br>&emsp; Calculating the overlap between our group atlas and Yeo 17 atlas (Yeo et al., 2011, J Neurophysiol) in order to name each network in our atlas. 
+1. Step_1st_CreatePrepData.m
+<br>&emsp; ```Creating the spatial neighborhood for fsaverage5 surface space. After removing medial wall, we have 18715 vertices.```
+2. Step_2nd_ParcellationInitialize.m
+<br>&emsp; ```Calculating the group parcellation, which will be the initialization of single subject parcellation. We randomly chose 100 subjects and combined these subjects' data along time points and run non-negative matrix factorization (NMF) to decompose the whole brain into 17 networks. We repeated this procedure 50 times, finally 50 group atlas was acquired.```
+3. Step_3rd_SelRobustInit.m
+<br>&emsp; ```Using normalized cuts based spectrum clustering method to cluster the acquired 50 group atlases. Finally, one group atlas was acquired.``` 
+4. Step_4th_IndividualParcel.m
+<br>&emsp; ```Based on the acquired group atlas and the subject's specific fMRI data, we calculated the atlas for this specific subject. Finally, each subject had a loading matrix (size: 18715*17), in which the loading value quantifies the probability each vertex belonging to each network.``` 
+5. Step_5th_AtlasInformation_Extract.m
+<br>&emsp; ```Extracting all subjects' loading matrix information into the same folder.```
+<br>&emsp; ```Also, calculating the hard label for each subject by categorizing each vertex to the network with the highest loading, and extracting all subjects' hard label information into the same folder.```
+6. Step_6th_GroupAtlas_Extract.m
+<br>&emsp; ```Extract loading matrix group atlas (the output of the script 'Step_3rd_SelRobustInit.m') and create the group hard label atlas by categorizing each vertex to the network with the highest loading.```
+7. Step_7th_Homogeneity.m
+<br>&emsp; ```Calculating the time series homogeneity for each subject based on their hard label atlas. The homogeneity was computed by averaging Pearson's correlations between the time series of all pairs of vertices within each network. The average correlations were then averaged across all networks while accounting for network size (Kong et al., 2018, Cerebral Cortex).```
+8. Step_8th_Visualize_Workbench_Atlas.m
+<br>&emsp; ```Creating files for workbench visualization, including group loading map of 17 network, group hard label atlas and two specific subjects' hard label atlases.```
+9. Step_9th_Visualize_Workbench_AtlasVariability.m
+<br>&emsp; ```Calculating inter-subjects variability of loadings according to the formula: MADM=median(|x(i) - median(x)|).```
+<br>&emsp; ```Calculating the average of 17 variability brain map.```
+<br>&emsp; ```Calculating inter-subjects variability of all subjects hard label atlases according to the formula: H(x)=-sum(p(label(i))*log2(p(label(i))), i is from 1 to 17, p(label(i)) is the probability label(i) appears.``` 
+10. Step_10th_Correspondence_YeoSystems.m
+<br>&emsp; ```Calculating the overlap between our group atlas and Yeo 17 atlas (Yeo et al., 2011, J Neurophysiol) in order to name each network in our atlas.``` 
 
 ### Step_3rd_SingleParcellation_Kong:
 Using Kong et al's single brain parcellation method (Kong et al., 2018, Cerebral Cortex; https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Kong2019_MSHBM) on our dataset. Then we will test the consistence between our results and Kong et al's method. 
