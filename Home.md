@@ -62,14 +62,24 @@ Using Kong et al's single brain parcellation method (Kong et al., 2018, Cerebral
 <br>&emsp; ```Calculating the overlap between group atlas from Kong et al., method and Yeo 17 atlas (Yeo et al., 2011, J Neurophysiol) in order to name each network.``` 
 
 #### Note: In all the following analysis, we mainly focused on loading atlas (or probabilistic atlas) and used hard label atlas as validation. That because we support the idea that each brain area may involve in multiple brain functions. 
-### Step_4th_ARI:
+### Step_4th_AtlasSimilarity:
+1. Step_1st_Hongming_Kong.m
+<br>&emsp; ```For each subject, we calculated the similarity (adjusted rand index) between hard label atlas in our results and the hard label atlas from Kong et al's method. ```
+2. Step_2nd_Individual_Group_AtlasLoading.m
+<br>&emsp; ```For loading atlas, we calculated the similarity (Pearson correlation) of each network between individual subject's atlas and group atlas.```
+3. Step_3rd_AgeCognitionEffect_Individual_Group_AtlasLoading.R
+<br>&emsp; ```For loading atlas, we calculated the age and cognition effects of the similarity (individual vs. group) of each network.```
+4. Step_4th_Individual_Group_AtlasLabel.m
+<br>&emsp; ```For hard label atlas, we calculated the similarity (adjusted rand index) of each network between individual subject's atlas and group atlas.```
+5. Step_5th_AgeCognitionEffect_Individual_Group_AtlasLabel.R
+<br>&emsp; ```For hard label atlas, we calculated the age and cognition effects of ARI (individual vs. group) of each network.``` 
 
 ### Step_5th_NetworkSizeEffects:
 We tested if network size change with age or cognition. For loading atlas, network size was quantified by the sum of loadings of the network. For hard label atlas, network size was quantified by the number of vertices. 
-<br>```Step1_NetworkSize_AtlasLoading_AgeCognitionEffects.R```
-<br>&emsp; Calculating the within-network time series homogeneity of the atlas for each subject. 
-<br>```Step2_NetworkSize_AtlasLabel_AgeCognitionEffects.R```
-<br>&emsp; Creating the files for visualization in workbench, including one group atlas and two single subjects' atlases.
+1. Step1_NetworkSize_AtlasLoading_AgeCognitionEffects.R
+<br>&emsp; ```Calculating the within-network time series homogeneity of the atlas for each subject.``` 
+2. Step2_NetworkSize_AtlasLabel_AgeCognitionEffects.R
+<br>&emsp; ```Creating the files for visualization in workbench, including one group atlas and two single subjects' atlases.```
 
 ### Step_6th_PredictionAnalysis:
 ### Step_1st_AgeCognitionPsycho_SaveMat.R
