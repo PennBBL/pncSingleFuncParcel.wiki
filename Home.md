@@ -82,6 +82,17 @@ We tested if network size change with age or cognition. Generalized additive mod
 <br>&emsp; ```For hard label atlas, network size was quantified by the number of vertices.```
 
 ### Step_6th_PredictionAnalysis:
+Individualized prediction of brain maturity and executive function performance using brain spatial topography (i.e., the pattern of whole-brain loadings or hard label).
+1. Step_1st_AgeCognitionPsycho_SaveMat.R
+#### AtlasLoading
+Here we used whole-brain loading pattern as features for prediction.
+1. Step_1st_AtlasFeature_SaveMat.m
+2. Step_2nd_Prediction_2Fold_Age.py and Step_2nd_Prediction_2Fold_EFAccuracy.py
+3. Step_3rd_Prediction_Specificity_Sig_Age.m and Step_3rd_Prediction_Specificity_Sig_EFAccuracy.m
+4. Step_4th_Prediction_ScatterPlot_2Fold_Age.R and Step_4th_Prediction_ScatterPlot_2Fold_EFAccuracy.R
+5. Step_5th_Weight_AllSubjects_Age.py and Step_5th_Weight_AllSubjects_EFAccuracy.py
+6. Step_6th_Weight_Visualize_Workbench_Age.m and Step_6th_Weight_Visualize_Workbench_EFAccuracy.m
+
 ### Step_1st_AgeCognitionPsycho_SaveMat.R
 
 ### Step_7th_Corr_EvoGradientMyelinScalingCBF
