@@ -105,6 +105,8 @@ Here we used whole-brain loading pattern as features for prediction.
 We also used hard label atlas to predict brain maturity and executive function performance. Totally the same 6 steps as AtlasLoading part. 
 
 ### Step_7th_Corr_EvoGradientMyelinScalingCBF
+We calculated the correlation between variability and age/cognition prediction weights, and also calculated the correlation between variability/age weights/cognition weights and evolutionary expansion (Hill et al., 2010, PNAS)/principle gradient ()/myelin/allometric scaling (Reardon et al., Science)/cerebral blood flow. Spin test (https://github.com/spin-test/spin-test) was used to evaluate the significance of the correlation. 
+1. 
 
 
 
