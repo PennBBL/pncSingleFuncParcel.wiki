@@ -1,7 +1,7 @@
 Welcome to the pncSingleFuncParcel wiki!
 
 ## Abstract: 
-Functional brain organization dynamically changes during the adolescent, however, the comparison of parcellation across this stage is still absent. In a sample of 713 human youths (ages 8-23 yr) who completed multi-modal functional MRI imaging (i.e., resting-state, nback, emotion identification) as part of the Philadelphia Neurodevelopmental Cohort, we capitalized upon a recently developed single-subject brain parcellation method in order to parcellate each subject's brain into 17 networks. We found
+
 
 
 ## Run the codes according to the order:
