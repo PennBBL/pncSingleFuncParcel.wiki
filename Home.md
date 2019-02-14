@@ -7,15 +7,15 @@ Brain structure and functions dynamically changes during the adolescent, however
 ### Step_1st_PrepareData:
 1. Step_1st_SubjectFilter.R
 <br>&emsp; Selecting our sample (i.e., 713 subjects). 
-<br>&emsp; Inclusion criteria: fsFinalExclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0; restExclude = 0; restExcludeVoxelwise = 0; nbackExclude = 0; nbackExcludeVoxelwise = 0; idemoFcExclude = 0; idemoFcExcludeVoxelwise = 0. Finally, a sample of 713 subjects was created.
+<br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0; restExclude = 0; restExcludeVoxelwise = 0; nbackExclude = 0; nbackExcludeVoxelwise = 0; idemoFcExclude = 0; idemoFcExcludeVoxelwise = 0. Finally, a sample of 713 subjects was created.```
 2. Step_2nd_ExtractBehavior.R
-<br>&emsp; We extracted the demographics, head motion during diffusion scanning and executive function performance.
+<br>&emsp; ```We extracted the demographics, head motion during diffusion scanning and executive function performance.```
 3. Step_3rd_CopyStructFSFiles.R
-<br>&emsp; Copying FreeSurfer processing results of structural MRI data, will be used for projecting functional data to surface space.
+<br>&emsp; ```Copying FreeSurfer processing results of structural MRI data, will be used for projecting functional data to surface space.```
 4. Step_4th_DataFSProcessing.m  
-&emsp; Projecting functional time series to surface space, and smoothing with 6mm kernel size in the fsaverage5 surface space. Particularly, resting-state data has 120 time points, Nback fMRI data has 231 time points, and emotion identification fMRI data has 204 time points. For task fMRI data, we have regressed the task information.
+&emsp; ```Projecting functional time series to surface space, and smoothing with 6mm kernel size in the fsaverage5 surface space. Particularly, resting-state data has 120 time points, Nback fMRI data has 231 time points, and emotion identification fMRI data has 204 time points. For task fMRI data, we have regressed the task information.```
 5. Step_5th_MergeModalities.m 
-<br>&emsp; Merging the three functional MRI modality across time points. So we have one functional imaging data with 555 time points for each subject.
+<br>&emsp; ```Merging the three functional MRI modality across time points. So we have one functional imaging data with 555 time points for each subject.```
 
 ### Step_2nd_SingleParcellation:
 Here, step1 to step4 are codes for single brain functional parcellation (Li et al., 2017, NeuroImage). See https://github.com/hmlicas/Collaborative_Brain_Decomposition for the codes of single parcellation. According to Yeo atlas (Yeo et al., 2011, J Neurophysiol), we parcellated the brain into 17 networks. 
