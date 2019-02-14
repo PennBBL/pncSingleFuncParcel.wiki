@@ -61,7 +61,7 @@ Using Kong et al's single brain parcellation method (Kong et al., 2018, Cerebral
 7. Step_9th_Correspondence_YeoSystems.m
 <br>&emsp; ```Calculating the overlap between group atlas from Kong et al., method and Yeo 17 atlas (Yeo et al., 2011, J Neurophysiol) in order to name each network.``` 
 
-#### Note: In all the following analysis, we mainly focused on loading atlas (or probabilistic atlas) and used hard label atlas as validation. That because we support the idea that each brain area may involve in multiple brain functions. 
+#### Note: In all the following analysis, we mainly focused on loading atlas (or probabilistic atlas) and used hard label atlas as validation. That because we suppose each brain area may involve in multiple brain functions. 
 ### Step_4th_AtlasSimilarity:
 1. Step_1st_Hongming_Kong.m
 <br>&emsp; ```For each subject, we calculated the similarity (adjusted rand index) between hard label atlas in our results and the hard label atlas from Kong et al's method. ```
