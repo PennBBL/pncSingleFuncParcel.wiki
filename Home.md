@@ -84,9 +84,12 @@ We tested if network size change with age or cognition. Generalized additive mod
 ### Step_6th_PredictionAnalysis:
 Individualized prediction of brain maturity and executive function performance using brain spatial topography (i.e., the pattern of whole-brain loadings or hard label).
 1. Step_1st_AgeCognitionPsycho_SaveMat.R
+<br>&emsp; ```Importing the demographics, motion and executive function performance into .mat file.```
 #### AtlasLoading
 Here we used whole-brain loading pattern as features for prediction.
 1. Step_1st_AtlasFeature_SaveMat.m
+<br>&emsp; ```For each subject, reshaping the loading matrix (18715*17) to a vector (1*318155), then combine all subjects' vectors. So, we have a big matrix 713*318155. However, most columns are all 0, we remove these columns. Finally, we have a matrix 713*83414, with 713 subjects and 83414 features.```
+<br>&emsp; ```Removing these 0 columns or not have no impact on the final prediction accuracy, as these features are 0 for all subjects and have no contribution to the prediction. But removing them could reduce the matrix size and accelerate the computation.```
 2. Step_2nd_Prediction_2Fold_Age.py and Step_2nd_Prediction_2Fold_EFAccuracy.py
 3. Step_3rd_Prediction_Specificity_Sig_Age.m and Step_3rd_Prediction_Specificity_Sig_EFAccuracy.m
 4. Step_4th_Prediction_ScatterPlot_2Fold_Age.R and Step_4th_Prediction_ScatterPlot_2Fold_EFAccuracy.R
