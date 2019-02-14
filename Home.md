@@ -91,12 +91,16 @@ Here we used whole-brain loading pattern as features for prediction.
 <br>&emsp; ```For each subject, reshaping the loading matrix (18715*17) to a vector (1*318155), then combine all subjects' vectors. So, we have a big matrix 713*318155. However, most columns are all 0, we remove these columns. Finally, we have a matrix 713*83414, with 713 subjects and 83414 features.```
 <br>&emsp; ```Removing these 0 columns or not have no impact on the final prediction accuracy, as these features are 0 for all subjects and have no contribution to the prediction. But removing them could reduce the matrix size and accelerate the computation.```
 2. Step_2nd_Prediction_2Fold_Age.py and Step_2nd_Prediction_2Fold_EFAccuracy.py
+<br>&emsp; ```Predict brain maturity and executive function (EF) performance using atlas loading features acquired in the first step. Two-fold cross validation/split-half was used here. We first sorted all subjects according to the age or EF and split the subjects into two halves, the first one is (1st, 3rd, 5th, ...) and the second one is (2nd, 4th, 6th, ...). Ridge regression was used to predict the behavior.```
+<br>&emsp; ```We applied permutation testing (i.e., 1,000 times) to evaluate the significance of the prediction accuracy.```
 3. Step_3rd_Prediction_Specificity_Sig_Age.m and Step_3rd_Prediction_Specificity_Sig_EFAccuracy.m
+<br>&emsp; ```Calculating the significance of the prediction accuracy based on the results of permutation testing. We controlled the covariates while calculating the correlation between actual and predicted scores.```
 4. Step_4th_Prediction_ScatterPlot_2Fold_Age.R and Step_4th_Prediction_ScatterPlot_2Fold_EFAccuracy.R
+<br>&emsp; ```Visualizing the scatter plot of the correlation between actual and predicted scores, controlling for covariates.```
 5. Step_5th_Weight_AllSubjects_Age.py and Step_5th_Weight_AllSubjects_EFAccuracy.py
+<br>&emsp; ```Using all subjects to calculate a contribution map of prediction.```
 6. Step_6th_Weight_Visualize_Workbench_Age.m and Step_6th_Weight_Visualize_Workbench_EFAccuracy.m
-
-### Step_1st_AgeCognitionPsycho_SaveMat.R
+<br>&emsp; ```Creating image files of contribution map for visualization in workbench.```
 
 ### Step_7th_Corr_EvoGradientMyelinScalingCBF
 
