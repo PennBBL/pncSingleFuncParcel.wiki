@@ -107,8 +107,11 @@ We also used hard label atlas to predict brain maturity and executive function p
 ### Step_7th_Corr_EvoGradientMyelinScalingCBF
 We calculated the correlation between variability and age/cognition prediction weights, and also calculated the correlation between variability/age weights/cognition weights and evolutionary expansion ```(Hill et al., 2010, PNAS)```/principle gradient ```(Margulies et al., 2016, PNAS)```/myelin ```(Fukutomi et al., 2018, NeuroImage)```/allometric scaling ```(Reardon et al., Science)```/cerebral blood flow. Spin test ```(https://github.com/spin-test/spin-test; Alexander-Bloch et al., 2018, NeuroImage)``` was used to evaluate the significance of the correlation. 
 1. Step_1st_PrepareData_ForSpinTest.R
+<br>&emsp; ```Importing variability/age weights/cognition weights into .csv file, which will be the input file for the spin test function.```
 2. Step_2nd_SpinTest_PermutationCreate.m
+<br>&emsp; ```Creating 1,000 permutation data of variability/age weights/cognition weights using spin test function.```
 3. Step_3rd_Data_Extract.m
+<br>&emsp; ```Extract all data into a .mat file, including actual data and 1,000 permutation data of variability, age prediction weights and EF prediction weights, also including the values of evolutionary expansion, principle gradient, myelin, allometric scaling and mean CBF data.```
 4. Step_4th_MeanVariability_AgeCognitionEffects_Corr.R
 5. Step_5th_Corr_Variability.R
 6. Step_6th_Corr_AgeWeights.R
