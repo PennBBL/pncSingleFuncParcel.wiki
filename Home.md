@@ -101,6 +101,8 @@ Here we used whole-brain loading pattern as features for prediction.
 <br>&emsp; ```Using all subjects to calculate a contribution map of prediction.```
 6. Step_6th_Weight_Visualize_Workbench_Age.m and Step_6th_Weight_Visualize_Workbench_EFAccuracy.m
 <br>&emsp; ```Creating image files of contribution map for visualization in workbench.```
+#### AtlasLabel
+We also used hard label atlas to predict brain maturity and executive function performance. Totally the same 6 steps as AtlasLoading part. 
 
 ### Step_7th_Corr_EvoGradientMyelinScalingCBF
 
