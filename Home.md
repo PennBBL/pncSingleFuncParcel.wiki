@@ -18,7 +18,7 @@ Brain structure and functions dynamically changes during the adolescent, however
 <br>&emsp; ```Merging the three functional MRI modality across time points. So we have one functional imaging data with 555 time points for each subject.```
 
 ### Step_2nd_SingleParcellation:
-Here, step1 to step4 are codes for single brain functional parcellation (Li et al., 2017, NeuroImage). See https://github.com/hmlicas/Collaborative_Brain_Decomposition for the codes of single parcellation. According to Yeo atlas (Yeo et al., 2011, J Neurophysiol), we parcellated the brain into 17 networks. 
+Here, step1 to step4 are codes for single brain functional parcellation ```(Li et al., 2017, NeuroImage)```. See ```https://github.com/hmlicas/Collaborative_Brain_Decomposition``` for the codes of single parcellation. According to Yeo atlas ```(Yeo et al., 2011, J Neurophysiol)```, we parcellated the brain into 17 networks. 
 1. Step_1st_CreatePrepData.m
 <br>&emsp; ```Creating the spatial neighborhood for fsaverage5 surface space. After removing medial wall, we have 18715 vertices.```
 2. Step_2nd_ParcellationInitialize.m
@@ -44,7 +44,7 @@ Here, step1 to step4 are codes for single brain functional parcellation (Li et a
 <br>&emsp; ```Calculating the overlap between our group atlas and Yeo 17 atlas (Yeo et al., 2011, J Neurophysiol) in order to name each network in our atlas.``` 
 
 ### Step_3rd_SingleParcellation_Kong:
-Using Kong et al's single brain parcellation method (Kong et al., 2018, Cerebral Cortex; https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Kong2019_MSHBM) on our dataset. Then we will test the consistence between our results and Kong et al's method. 
+Using Kong et al's single brain parcellation method ```(Kong et al., 2018, Cerebral Cortex; https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Kong2019_MSHBM)``` on our dataset. Then we will test the consistence between our results and Kong et al's method. 
 1. Step_1st_ConvertFileFormat.m
 <br>&emsp; ```Converting .mgh file into .nii.gz file. Kong et al's method need this kind input.``` 
 2. Step_2nd_PrepareInput_ForGenerateProfile.m and Step_3rd_GenerateProfile.m
