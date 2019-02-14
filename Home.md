@@ -111,25 +111,15 @@ We calculated the correlation between variability and age/cognition prediction w
 2. Step_2nd_SpinTest_PermutationCreate.m
 <br>&emsp; ```Creating 1,000 permutation data of variability/age weights/cognition weights using spin test function.```
 3. Step_3rd_Data_Extract.m
-<br>&emsp; ```Extract all data into a .mat file, including actual data and 1,000 permutation data of variability, age prediction weights and EF prediction weights, also including the values of evolutionary expansion, principle gradient, myelin, allometric scaling and mean CBF data.```
+<br>&emsp; ```Extracting all data into a .mat file, including actual data and 1,000 permutation data of variability, age prediction weights and EF prediction weights, also including the values of evolutionary expansion, principle gradient, myelin, allometric scaling and mean CBF data.```
 4. Step_4th_MeanVariability_AgeCognitionEffects_Corr.R
+<br>&emsp; ```Calculating the correlation between variability and age or cognition prediction weights. Also calculating the correlation between variability and the 1,000 permuted age or cognition prediction weights. The P value was calculated by dividing the number of permutations that showed a higher value than the actual value for the real sample by the total number of permutations (i.e., 1,000).```
 5. Step_5th_Corr_Variability.R
+<br>&emsp; ```Calculating the correlation between variability and evolutionary expansion / principle gradient / myelin / allometric scaling / cerebral blood flow, and also calculating the significance of the correlation.```
 6. Step_6th_Corr_AgeWeights.R
+<br>&emsp; ```Calculating the correlation between age prediction weights and evolutionary expansion / principle gradient / myelin / allometric scaling / cerebral blood flow, and also calculating the significance of the correlation.```
 7. Step_7th_Corr_CognitionWeights.R
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<br>&emsp; ```Calculating the correlation between EF prediction weights and evolutionary expansion / principle gradient / myelin / allometric scaling / cerebral blood flow, and also calculating the significance of the correlation.```
 
 
 ## Note:
