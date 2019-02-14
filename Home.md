@@ -75,11 +75,11 @@ Using Kong et al's single brain parcellation method (Kong et al., 2018, Cerebral
 <br>&emsp; ```For hard label atlas, we calculated the age and cognition effects of ARI (individual vs. group) of each network.``` 
 
 ### Step_5th_NetworkSizeEffects:
-We tested if network size change with age or cognition. For loading atlas, network size was quantified by the sum of loadings of the network. For hard label atlas, network size was quantified by the number of vertices. 
+We tested if network size change with age or cognition. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is assumed to be non-linear. 
 1. Step1_NetworkSize_AtlasLoading_AgeCognitionEffects.R
-<br>&emsp; ```Calculating the within-network time series homogeneity of the atlas for each subject.``` 
+<br>&emsp; ```For loading atlas, network size was quantified by the sum of loadings of the network.``` 
 2. Step2_NetworkSize_AtlasLabel_AgeCognitionEffects.R
-<br>&emsp; ```Creating the files for visualization in workbench, including one group atlas and two single subjects' atlases.```
+<br>&emsp; ```For hard label atlas, network size was quantified by the number of vertices.```
 
 ### Step_6th_PredictionAnalysis:
 ### Step_1st_AgeCognitionPsycho_SaveMat.R
