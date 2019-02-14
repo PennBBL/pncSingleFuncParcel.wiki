@@ -123,4 +123,5 @@ We calculated the correlation between variability and age/cognition prediction w
 
 
 ## Note:
-g_ls.m is a funtion that will be used in the Maltab scripts here. PSOM (http://psom.simexp-lab.org/) is used for parallelization when calculating all subjects' energy metrics. I recommend to set path /data/jux/BBL/projects/pncControlEnergy/scripts/MatlabToolbox/PANDA_1.3.1_64. g_ls.m and PSOM are included in this folder.
+1. g_ls.m is a funtion that will be used in the Maltab scripts here. PSOM (http://psom.simexp-lab.org/) is used for parallelization. Both g_ls.m and PSOM can also be found in our previous software PANDA (https://github.com/ZaixuCui/PANDA; https://www.nitrc.org/projects/panda). 
+2. The functions folder include the functions of homogeneity calculation, fMRI data projection to surface, modalities merge, and ridge regression for both continuous variables and categorical variables. 
